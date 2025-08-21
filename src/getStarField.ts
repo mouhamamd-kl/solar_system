@@ -3,7 +3,7 @@ import { loadStarTextures } from "./helpers2";
 const textures = await loadStarTextures(); // If using async/await
 export default function getStarfield({ numStars = 500 } = {}) {
     function randomSpherePoint() {
-        const radius = Math.random() * 25 + 25;
+        const radius = Math.random() * 2500 + 2500;
         const u = Math.random();
         const v = Math.random();
         const theta = 2 * Math.PI * u;
