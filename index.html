@@ -4,10 +4,89 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Three.js TypeScript Tutorials by Sean Bradley : https://sbcode.net/threejs</title>
+    <link rel="stylesheet" href="/src/assets/style.css">
   </head>
 
   <body>
     <!-- <canvas class="webgl"></canvas> -->
-    <script type="module" src="/src/main.ts"></script>
+    
+    <!-- Planet Navigation GUI -->
+    <!-- <div id="planet-nav" class="planet-navigation">
+      <div class="nav-header">
+        <h3>🌌 Solar System Navigator</h3>
+        <button id="toggle-nav" class="toggle-btn">−</button>
+      </div>
+      <div class="nav-content">
+        <div class="planet-list">
+                  <button class="planet-btn sun-btn" data-planet="Sun">
+          <span class="planet-icon">☀️</span>
+          <span class="planet-name">Sun</span>
+        </button>
+        <button class="planet-btn mercury-btn" data-planet="Mercury">
+          <span class="planet-icon">🪐</span>
+          <span class="planet-name">Mercury</span>
+        </button>
+        <button class="planet-btn venus-btn" data-planet="Venus">
+          <span class="planet-icon">🪐</span>
+          <span class="planet-name">Venus</span>
+        </button>
+        <button class="planet-btn earth-btn" data-planet="Earth">
+          <span class="planet-icon">🌍</span>
+          <span class="planet-name">Earth</span>
+        </button>
+        <button class="planet-btn mars-btn" data-planet="Mars">
+          <span class="planet-icon">🔴</span>
+          <span class="planet-name">Mars</span>
+        </button>
+        <button class="planet-btn jupiter-btn" data-planet="Jupiter">
+          <span class="planet-icon">🪐</span>
+          <span class="planet-name">Jupiter</span>
+        </button>
+        <button class="planet-btn saturn-btn" data-planet="Saturn">
+          <span class="planet-icon">🪐</span>
+          <span class="planet-name">Saturn</span>
+        </button>
+        <button class="planet-btn uranus-btn" data-planet="Uranus">
+          <span class="planet-icon">🪐</span>
+          <span class="planet-name">Uranus</span>
+        </button>
+        <button class="planet-btn neptune-btn" data-planet="Neptune">
+          <span class="planet-icon">🪐</span>
+          <span class="planet-name">Neptune</span>
+        </button>
+        <button class="planet-btn pluto-btn" data-planet="Pluto">
+          <span class="planet-icon">🪐</span>
+          <span class="planet-name">Pluto</span>
+        </button>
+        </div>
+        <div class="nav-controls">
+          <button id="reset-view" class="control-btn">🏠 Reset View</button>
+          <button id="toggle-orbits" class="control-btn">🔄 Toggle Orbits</button>
+          <div id="time-display" class="time-display">
+            <span>Elapsed Time: 0 Days</span>
+          </div>
+
+          <div id="speed-control" class="speed-control">
+            <label for="speed-slider">Simulation Speed:</label>
+            <input type="range" id="speed-slider" min="1" max="10000" value="2500">
+            <span id="speed-value">2500x</span>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+    <div id="planetInfo" class="planet-info" style="display: none;">
+      <div class="info-header">
+        <h3 id="planetName"></h3>
+        <button onclick="closeInfo()" class="close-btn">×</button>
+      </div>
+      <div class="info-content">
+        <pre id="planetDetails"></pre>
+      </div>
+    </div>
+
+    <div id="gui-container" style="z-index: 100;"></div>
+
+    <script type="module" src="/src/app/main.ts"></script>
   </body>
 </html>
